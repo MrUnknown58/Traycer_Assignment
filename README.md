@@ -1,36 +1,46 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Traycer Modern
 
-## Getting Started
+Traycer Modern is a demo web app that showcases an AI-driven planning layer for
+code generation. It combines a multi-agent analysis pipeline with a
+developer-focused UI that surfaces plans, generated code previews, and safe
+apply workflows for local projects.
 
-First, run the development server:
+## Highlights
+
+- Multi-agent pipeline (Analysis → Observation → Approach → Planning)
+- Plan board with step cards and per-step code generation
+- Syntax-highlighted previews, colorized diffs, and apply workflows
+- Optional local File System Access integration for real file read/write
+- TypeScript + Next.js + Tailwind CSS stack
+
+## Quick start
 
 ```bash
+git clone <repo-url>
+cd traycer-modern
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+# open http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## How to tidy repository
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Large internal docs were archived to `internal_docs/ARCHIVE.md`. To remove the
+old top-level markdown files from git tracking locally run:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+git rm ARCHITECTURE.md BUG_FIXES.md BUILD_SUMMARY.md FEATURE_STATUS.md \
+  FILE_SYSTEM_GUIDE.md GEMINI_INTEGRATION.md GETTING_STARTED.md IMPLEMENTATION_STATUS.md \
+  LATEST_UPDATES.md PROJECT_STATUS.md STATUS_UPDATE.md CRITICAL_FIXES.md
+git commit -m "Remove archived internal docs"
+```
 
-## Learn More
+## Contributing
 
-To learn more about Next.js, take a look at the following resources:
+- Create small, focused PRs
+- Prefer feature branches
+- Add tests for logic-heavy code (analyzers, agents)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## License
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT
